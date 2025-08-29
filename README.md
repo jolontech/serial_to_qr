@@ -10,14 +10,14 @@
 
 ```zsh
 % cd src
-% python genereate_qrcode.py --code example.csv --outdir ./example
+% python serial_to_qr.py --code example.csv --outdir ./example --ncol 5
 ```
 
 ## How to use
 
 ```zsh
 % cd src
-% python genereate_qrcode.py --code [CSV file of serial codes] --outdir [output directory path]
+% python serial_to_qr.py --code [CSV file of serial codes] --outdir [output directory path] --ncol [number of columns of QR matrix]
 ```
 
 
