@@ -1,0 +1,11 @@
+async-timeout==5.0.1
+numpy==2.2.6
+pandas==2.3.2
+pillow==11.3.0
+python-dateutil==2.9.0.post0
+pytz==2025.2
+qr==0.6.0
+qrcode==8.2
+redis==6.4.0
+six==1.17.0
+tzdata==2025.2
