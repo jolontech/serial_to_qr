@@ -90,6 +90,8 @@ def get_concat_h(img_files):
 def concat_qrcodes(out_dir, ncol):
   qrcode_files = glob.glob(out_dir + '/*')
   qrcode_files = [s for s in qrcode_files if 'QR_' in s]
+  qrcode_files.sort()
+    
   img_files = qrcode_files[0: ncol]
   dst_h_1 = get_concat_h(img_files)
   for i in range(ncol, len(qrcode_files), ncol):
